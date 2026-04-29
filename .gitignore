@@ -1,0 +1,8 @@
+*.zip
+*.rar
+*.7z
+*.mp4
+*.psd
+node_modules/
+.env
+.bin
